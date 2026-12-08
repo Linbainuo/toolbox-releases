@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "revision": 18,
+  "revision": 17,
   "minimumBuild": 22,
-  "maximumBuild": 56,
+  "maximumBuild": 51,
   "contract": 1,
-  "size": 4123136,
+  "size": 3873280,
   "product": "LinBainuoToolbox",
   "channelId": "stable",
-  "id": "toolbox-blender-ai-18",
+  "id": "toolbox-blender-ai-17",
   "scope": "stager-and-painter",
-  "sha256": "7ecb774974bbb8614db5fe416f2114361e6fdf786725c2adcc411567dd58601b",
-  "signature": "aMjvvjt9fbOdjql98rugyzHQ+wbkGRqhJLpQa4NHzWJP+SNG4hnafNcK35m2I+LzoIBWiFoq/vHtHZkILNcOzQ1bHjsrWyE4/frko7PfSt742ytJWaEaz/HOtU3K+X0UJUjHOW9z2Eu29YEeQfgKp+msEUR3JC2eJMhczs4XdZ0AzxFl8oTH/0mWfIM1K+sPNc5QAWXH56kQvZZNF4lHzn5yUjJ45VBWW1vm5JtSbWp5CTN5rwDn3E7zDv9zaPoeWfZ0xOMyUjkm3T+XzzQIxrITBDVb/0UD7wC7SW4xVvwCyQJgGrq2+2zcdmF0mPS2gL7SMt0uMpCZef5WMCpWOg==",
-  "notes": "重大更新"
+  "sha256": "0e18a6f1545477d933f827995204f52ff3fc7ae4c3e3067e9daca9c5871914bf",
+  "signature": "i2U8AWX6qRMw+XPdNuMvIKwT8Dj/zQOdH7U9Ld5D3XUafmxM1W1igpotoflWW7XJrVx9HWNHYCciNGKqWQWO5lhTy0VzII3WcUwkTIPTj9W+H5iuC4kjauSWnRuW0hEXl2c5PJv0YPoz1tjfpZLfeZ16IOko/iNbBy1Ce8wNtoDuNIEu4D7d719aueqaNCerTDiex29D+v7XExnUQsGwVAPZx58C+aqma2zwBFaXDGWeR1OCerJgJUUoCLysNXRRGhNOZ9oBbv/tbTey02q1lMNjCdA1Txdv+4zZAFBkcqP1FXyneluO30SnuesAKPb6e1J0QaxVvdeAEUrt0y45UA==",
+  "notes": "优化 Stager 安装流程，减少 PowerShell 重复启动及安装等待。"
 }
