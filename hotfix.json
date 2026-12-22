@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "revision": 17,
-  "minimumBuild": 22,
-  "maximumBuild": 51,
+  "revision": 19,
+  "minimumBuild": 59,
+  "maximumBuild": 60,
   "contract": 1,
-  "size": 3873280,
+  "size": 3226112,
   "product": "LinBainuoToolbox",
   "channelId": "stable",
-  "id": "toolbox-blender-ai-17",
-  "scope": "stager-and-painter",
-  "sha256": "0e18a6f1545477d933f827995204f52ff3fc7ae4c3e3067e9daca9c5871914bf",
-  "signature": "i2U8AWX6qRMw+XPdNuMvIKwT8Dj/zQOdH7U9Ld5D3XUafmxM1W1igpotoflWW7XJrVx9HWNHYCciNGKqWQWO5lhTy0VzII3WcUwkTIPTj9W+H5iuC4kjauSWnRuW0hEXl2c5PJv0YPoz1tjfpZLfeZ16IOko/iNbBy1Ce8wNtoDuNIEu4D7d719aueqaNCerTDiex29D+v7XExnUQsGwVAPZx58C+aqma2zwBFaXDGWeR1OCerJgJUUoCLysNXRRGhNOZ9oBbv/tbTey02q1lMNjCdA1Txdv+4zZAFBkcqP1FXyneluO30SnuesAKPb6e1J0QaxVvdeAEUrt0y45UA==",
-  "notes": "优化 Stager 安装流程，减少 PowerShell 重复启动及安装等待。"
+  "id": "toolbox-stager-19",
+  "scope": "stager",
+  "sha256": "71a79f1320783628402372835d44dac92e7a1b785ed5f551d499732ee33ca81d",
+  "signature": "IbWgjiGtJy0IBfGCXTYC9nPzShG/YlwLwsvnlbBhTts9jfyTbcRk4geDl/RfkWI4NxzlxzDMd3aduOtcQjDbAxXj9kDPOO3+ONManLz1U/syPvBKJk9hYVFWBMunskwLu7+vvHdgzZYeEc2/OyUw6pNGlA1afr5tIN5QO1VrQQwzAekYk12kSkswb8/4r9FF7FKrYSYCoz0RgD3b5WFI85EgoZ1g2LzffZzgKLfNztMnPTKdhbu0LkRXPyz9LhjixaqiJd87hugiJkxunblSExbv6CzWjS7of4lk6US6BGmofLamC/DK5ZQYyVwG3lgJnQazEIeGZkdH08POD+8I7Q==",
+  "notes": "Stager 增强补丁已恢复到 1.5.10。请保存工程并关闭 Stager 和 Painter。已装 1.5.11 的用户请在 Stager 页面点击「回退至 1.5.10」。已装 1.5.10 的用户无需操作。"
 }
