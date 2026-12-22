@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "revision": 21,
+  "revision": 22,
   "minimumBuild": 59,
   "maximumBuild": 60,
   "contract": 1,
-  "size": 3728896,
+  "size": 3732992,
   "product": "LinBainuoToolbox",
   "channelId": "stable",
-  "id": "toolbox-stager-21",
+  "id": "toolbox-stager-22",
   "scope": "stager",
-  "sha256": "d9a33197ae49aeb18cbe6581f19b704183ce32d96653a80387ac12614e857b98",
-  "signature": "nswm4ucIDZ/ltphY22rzfBi3PnxZHFQZ6whba/68W7DVWorac5TyMuJlkFGnaROdCktbnobY1NlVitlN4d0/ZQObwzcap2d3NaUFryiu6wT/RU0bZaFFKfFqbM8FmlVNL6rGDS36ohNPLx42Rnj+UIt4URsq2bY3nkHE15QK8Gbico3juCNMvBUYO//MEMIlPb+ax1qWxD3yuiCUlZJ3kMpMe776DqQz0EUmwcJek/UfN2+o6PhKjD3+JD+mVyIfoBD9dPCm7/vXIBnI4yGNdLs/8gFPs9QWVtUSTV2yscO4J5GUg1GFrUYy3poEl39aaZVGHFAPSDabVJYDGQsRPg==",
-  "notes": "Stager 1.5.10 · Auto 工作区内置 15 个默认节点。新工程和旧版空白工作区在首次进入工作区时载入模板，已有节点和连线保留。默认开启 Lat、Med 和 Lat45。请保存工程并关闭 Stager 和 Painter。已装 1.5.10 的用户在工具箱 Stager 页面点击「修复工作区」，包括上次已修复的用户。已装 1.5.11 请点「回退至 1.5.10」。"
+  "sha256": "95e5c8dbfe4c57aedf6b37d6bd894fef6269506392eb95e0576ef645eec93076",
+  "signature": "eTSdFK0CYL+Es32A/wvHCi7vGdXeZgC8u5aCxOk1E/Rw5Y/FXU/HHQO3km9snJksCwkTOXWap3/uZBsebTNlxGyqZSzyDSVPZ8YjUXnaVWQRESI5Tiph4TwH1IB3V0wm2ix+ibcB/KceB6VIRKSdOe+QpABeSz7o4J5EHXCbvTZ3JkXF4+8YPsXaBfuVmwHH4cmD1ID7OoR5pVvavGeGBZhr8yJWW6K1acR9KW4AFOAGRBYvBg2Qj2btbcsvVIJPUJiL8kDOP3CZ0/mn3yKU4Sh2/T+67OC0karhydPJ0zTMj926QcwTqQ3JJ9prA3eN9DulhraxZ9OasO2vt+zT3g==",
+  "notes": "Stager 1.5.10 · Auto 工作区。新工程和旧版空白布局载入 15 个默认节点，Exp45 默认启用并公开爆炸图，保留已有节点、连线和输出选择。请保存工程并关闭 Stager。已装 1.5.10 的用户在工具箱 Stager 页面点击「修复工作区 R22」，确认显示「工作区已修复 R22」后重新打开。已装 1.5.11 请同时关闭 Painter，再点「回退至 1.5.10」。"
 }
