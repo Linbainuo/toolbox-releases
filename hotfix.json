@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "revision": 23,
+  "revision": 24,
   "minimumBuild": 59,
   "maximumBuild": 60,
   "contract": 1,
-  "size": 4070400,
+  "size": 4070912,
   "product": "LinBainuoToolbox",
   "channelId": "stable",
-  "id": "toolbox-rhino-stager-23",
+  "id": "toolbox-rhino-stager-24",
   "scope": "stager",
-  "sha256": "2657afe04830145feca8e21445af64e4457d9c5c2a5f7f9c3347800171397ca8",
-  "signature": "J194MGJJ30drgMd6z/ZvLCIxyPbhX5zi034XM1xuo4T7Cfw5Sd5KTuwHisgWVypb9zI0AB3WNJssi2AS7hIjS1WA+YFDvogST5I9gKMmasTZpK7KUYtpHs8LErHyxyC3A+tfXSpSJc047C5r9gZrsS5iMbeFiSyVtH6juh+EkSs6eD4smsPDWm62Te4YLKOr/IgbSAL66pGVd3Pj81ehGnhh2UqaSsvwykL+56h9HWOFjfkePEEKw47gzSevttWRQEM/pqqdsmxER7W7s+ncDJ7MXk5KVjA3rD/uK4nWG0siyN0c2CctpamyM6zrwD9o9FMxBymPWkaTVjBJnvxC1Q==",
-  "notes": "Rhino 7 / 8 新增 Burger 自动翻面 1.5.0，保留 Stager 工作区修复 R22。\n\n在工具箱中打开「Rhino → Burger 自动翻面 → 前往安装」，选择目标版本。请先保存模型并关闭该版本的 Rhino，再点击「安装插件」或「更新插件」。已注册的 1.2.3 可直接升级，手动安装的原文件会保留。\n\n热修本身不会自动改动 Rhino。保留 Stager 1.5.10 的工作区修复和 1.5.11 回退功能。"
+  "sha256": "8e0be5f1aca4cda4973ce8822dfa9ef16c344b6773a20f133162a09dcaf062d8",
+  "signature": "LfShHuLMqxClOMnjWKK4RWHKF4BAdJYQN8Vt72RHBZ21TfnKjyTwXsZyPO8Hm6jCgwlM+WhSh7OVWX7T/8sp2tgL86OfKMG4f0WIQ7A/7DnnanMCYw5+q9G6xCUsN/PVZvFIM24HVYa62TFJ8aHlCK7VSPwdPQY5qzQvw5zDDAe8OoTXXzDCKGtQAYeMop7TFnpmAVmQ9WEySHIMnI8LobAUNejBoA8Cn+F0WLRR5BLVLWdtjAwKAMDb3OHvaK/Mm6+uvmE6DUOKEtj4ZQR0WxXV39pltfFRQjxZjbYM3ytF87fGvqFbYzadcEXbNS3rgqN9GW6kSlmoPs9h5Fu8Fw==",
+  "notes": "Rhino · Burger 安装页修复 R24\n\n修复左下角提示与「卸载插件」「导出安装包」重叠的问题。安装校验通过后，右下角显示「安装完成」，避免重复安装。检测到新版本或文件异常时仍可更新、修复。\n\n保留 R23 的 Burger 1.5.0 安装管理和 R22 的 Stager 工作区修复及回退功能。无需重新安装插件。"
 }
