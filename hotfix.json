@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "revision": 22,
+  "revision": 23,
   "minimumBuild": 59,
   "maximumBuild": 60,
   "contract": 1,
-  "size": 3732992,
+  "size": 4070400,
   "product": "LinBainuoToolbox",
   "channelId": "stable",
-  "id": "toolbox-stager-22",
+  "id": "toolbox-rhino-stager-23",
   "scope": "stager",
-  "sha256": "95e5c8dbfe4c57aedf6b37d6bd894fef6269506392eb95e0576ef645eec93076",
-  "signature": "eTSdFK0CYL+Es32A/wvHCi7vGdXeZgC8u5aCxOk1E/Rw5Y/FXU/HHQO3km9snJksCwkTOXWap3/uZBsebTNlxGyqZSzyDSVPZ8YjUXnaVWQRESI5Tiph4TwH1IB3V0wm2ix+ibcB/KceB6VIRKSdOe+QpABeSz7o4J5EHXCbvTZ3JkXF4+8YPsXaBfuVmwHH4cmD1ID7OoR5pVvavGeGBZhr8yJWW6K1acR9KW4AFOAGRBYvBg2Qj2btbcsvVIJPUJiL8kDOP3CZ0/mn3yKU4Sh2/T+67OC0karhydPJ0zTMj926QcwTqQ3JJ9prA3eN9DulhraxZ9OasO2vt+zT3g==",
-  "notes": "Stager 1.5.10 · Auto 工作区。新工程和旧版空白布局载入 15 个默认节点，Exp45 默认启用并公开爆炸图，保留已有节点、连线和输出选择。请保存工程并关闭 Stager。已装 1.5.10 的用户在工具箱 Stager 页面点击「修复工作区 R22」，确认显示「工作区已修复 R22」后重新打开。已装 1.5.11 请同时关闭 Painter，再点「回退至 1.5.10」。"
+  "sha256": "2657afe04830145feca8e21445af64e4457d9c5c2a5f7f9c3347800171397ca8",
+  "signature": "J194MGJJ30drgMd6z/ZvLCIxyPbhX5zi034XM1xuo4T7Cfw5Sd5KTuwHisgWVypb9zI0AB3WNJssi2AS7hIjS1WA+YFDvogST5I9gKMmasTZpK7KUYtpHs8LErHyxyC3A+tfXSpSJc047C5r9gZrsS5iMbeFiSyVtH6juh+EkSs6eD4smsPDWm62Te4YLKOr/IgbSAL66pGVd3Pj81ehGnhh2UqaSsvwykL+56h9HWOFjfkePEEKw47gzSevttWRQEM/pqqdsmxER7W7s+ncDJ7MXk5KVjA3rD/uK4nWG0siyN0c2CctpamyM6zrwD9o9FMxBymPWkaTVjBJnvxC1Q==",
+  "notes": "Rhino 7 / 8 新增 Burger 自动翻面 1.5.0，保留 Stager 工作区修复 R22。\n\n在工具箱中打开「Rhino → Burger 自动翻面 → 前往安装」，选择目标版本。请先保存模型并关闭该版本的 Rhino，再点击「安装插件」或「更新插件」。已注册的 1.2.3 可直接升级，手动安装的原文件会保留。\n\n热修本身不会自动改动 Rhino。保留 Stager 1.5.10 的工作区修复和 1.5.11 回退功能。"
 }
