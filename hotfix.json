@@ -1,15 +1,15 @@
 {
-  "schema": 1,
-  "revision": 24,
-  "minimumBuild": 59,
-  "maximumBuild": 60,
-  "contract": 1,
-  "size": 4070912,
-  "product": "LinBainuoToolbox",
-  "channelId": "stable",
-  "id": "toolbox-rhino-stager-24",
-  "scope": "stager",
-  "sha256": "8e0be5f1aca4cda4973ce8822dfa9ef16c344b6773a20f133162a09dcaf062d8",
-  "signature": "LfShHuLMqxClOMnjWKK4RWHKF4BAdJYQN8Vt72RHBZ21TfnKjyTwXsZyPO8Hm6jCgwlM+WhSh7OVWX7T/8sp2tgL86OfKMG4f0WIQ7A/7DnnanMCYw5+q9G6xCUsN/PVZvFIM24HVYa62TFJ8aHlCK7VSPwdPQY5qzQvw5zDDAe8OoTXXzDCKGtQAYeMop7TFnpmAVmQ9WEySHIMnI8LobAUNejBoA8Cn+F0WLRR5BLVLWdtjAwKAMDb3OHvaK/Mm6+uvmE6DUOKEtj4ZQR0WxXV39pltfFRQjxZjbYM3ytF87fGvqFbYzadcEXbNS3rgqN9GW6kSlmoPs9h5Fu8Fw==",
-  "notes": "Rhino · Burger 安装页修复 R24\n\n修复左下角提示与「卸载插件」「导出安装包」重叠的问题。安装校验通过后，右下角显示「安装完成」，避免重复安装。检测到新版本或文件异常时仍可更新、修复。\n\n保留 R23 的 Burger 1.5.0 安装管理和 R22 的 Stager 工作区修复及回退功能。无需重新安装插件。"
+    "schema":  1,
+    "revision":  25,
+    "minimumBuild":  61,
+    "maximumBuild":  61,
+    "contract":  1,
+    "size":  4070912,
+    "product":  "LinBainuoToolbox",
+    "channelId":  "stable",
+    "id":  "toolbox-rhino-stager-25",
+    "scope":  "stager",
+    "sha256":  "8e0be5f1aca4cda4973ce8822dfa9ef16c344b6773a20f133162a09dcaf062d8",
+    "signature":  "ElsbMZ0L50RJDmIqWz+JSARx9pLRPr4aiSGGr1hkRaF6zmxPW/SfwByVjw9bQXLYkmE34Gp+i+JlU+8oT749mLPsLhhMy08KD3ZHfjnQKSzx0mPzn0TOFwKFQ5ucCzbSFx1xLXVhjBLlaBKyAOd2ziGSBEgirswj8clHn9BDazyVpWNqrSZsM8TYjlOcEumdwMcv+xaQhurlrJi24+k+DF8EThVgTXknhdO5hAfjAes/ImP3PP7r6WKlINDYCU9/0V9Xcytx6E3UeZ89q4ibEl8R/jMkP3Ej3/n4/21lTYPUfJeHf7j914fKvqhLGbN6I5vrfIsCiB5KUWFPUTycuw==",
+    "notes":  "此模块随工具箱完整更新内置，保留 Stager 工作区修复和 Rhino 安装管理。已安装的插件与用户工程保持原样。"
 }
