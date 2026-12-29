@@ -1,15 +1,15 @@
 {
     "schema":  1,
-    "revision":  25,
-    "minimumBuild":  61,
-    "maximumBuild":  61,
+    "revision":  26,
+    "minimumBuild":  62,
+    "maximumBuild":  62,
     "contract":  1,
     "size":  4070912,
     "product":  "LinBainuoToolbox",
     "channelId":  "stable",
-    "id":  "toolbox-rhino-stager-25",
+    "id":  "toolbox-rhino-stager-26",
     "scope":  "stager",
     "sha256":  "8e0be5f1aca4cda4973ce8822dfa9ef16c344b6773a20f133162a09dcaf062d8",
-    "signature":  "ElsbMZ0L50RJDmIqWz+JSARx9pLRPr4aiSGGr1hkRaF6zmxPW/SfwByVjw9bQXLYkmE34Gp+i+JlU+8oT749mLPsLhhMy08KD3ZHfjnQKSzx0mPzn0TOFwKFQ5ucCzbSFx1xLXVhjBLlaBKyAOd2ziGSBEgirswj8clHn9BDazyVpWNqrSZsM8TYjlOcEumdwMcv+xaQhurlrJi24+k+DF8EThVgTXknhdO5hAfjAes/ImP3PP7r6WKlINDYCU9/0V9Xcytx6E3UeZ89q4ibEl8R/jMkP3Ej3/n4/21lTYPUfJeHf7j914fKvqhLGbN6I5vrfIsCiB5KUWFPUTycuw==",
-    "notes":  "此模块随工具箱完整更新内置，保留 Stager 工作区修复和 Rhino 安装管理。已安装的插件与用户工程保持原样。"
+    "signature":  "edmH0uekAzlsaH74KGeiz7F/0YF8FZoIUISAoYBkggbaFe/igi1upPyhjqzxidCvlw/fpt/23xwp4sxz0Cf/ktgzg1E4AeBLwiyM/pNpeJ4WhCiHJfLlAyoy2i1bnuIeqO/qapIADnFPiJFo+ZRV7nLSf8ZDYj3ybmFh4iV8ja2VuHF2ePIYKB1wR2PPKXe2tu1794aizYRBX1Rtcoi8QDMyOzzCnJnpB16zp5Wc0cflMvehQwaqx4pD6iypuHs5ePDN2Zu0627HKzfJ4t5oDUAqceI00n+QnznDqoEvkCPZZ7Co+IkcdA2enDUUEjS1cxFiR53jeksTRgQHSP6hJg==",
+    "notes":  "本次热修复已随工具箱 B62 内置。安装前显示占用进程，安装后返回时跳过版本选择。无需另行更新插件。"
 }
