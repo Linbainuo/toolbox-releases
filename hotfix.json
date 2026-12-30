@@ -1,15 +1,15 @@
 {
     "schema":  1,
-    "revision":  26,
+    "revision":  28,
     "minimumBuild":  62,
     "maximumBuild":  62,
     "contract":  1,
-    "size":  4070912,
+    "size":  4110848,
     "product":  "LinBainuoToolbox",
     "channelId":  "stable",
-    "id":  "toolbox-rhino-stager-26",
-    "scope":  "stager",
-    "sha256":  "8e0be5f1aca4cda4973ce8822dfa9ef16c344b6773a20f133162a09dcaf062d8",
-    "signature":  "edmH0uekAzlsaH74KGeiz7F/0YF8FZoIUISAoYBkggbaFe/igi1upPyhjqzxidCvlw/fpt/23xwp4sxz0Cf/ktgzg1E4AeBLwiyM/pNpeJ4WhCiHJfLlAyoy2i1bnuIeqO/qapIADnFPiJFo+ZRV7nLSf8ZDYj3ybmFh4iV8ja2VuHF2ePIYKB1wR2PPKXe2tu1794aizYRBX1Rtcoi8QDMyOzzCnJnpB16zp5Wc0cflMvehQwaqx4pD6iypuHs5ePDN2Zu0627HKzfJ4t5oDUAqceI00n+QnznDqoEvkCPZZ7Co+IkcdA2enDUUEjS1cxFiR53jeksTRgQHSP6hJg==",
-    "notes":  "本次热修复已随工具箱 B62 内置。安装前显示占用进程，安装后返回时跳过版本选择。无需另行更新插件。"
+    "id":  "toolbox-stitch-normals-28",
+    "scope":  "painter",
+    "sha256":  "d2678bd9d861d42559b8d006a0ee61c179bae3024d375f84eac3232f902a4b75",
+    "signature":  "MVojK2lmEy38s/PZzH9IdYGk3K63V3Ym/uWYk34PL5QaNjwJKoatlwYYpT90bOLisNG6nh0mSB1lQvBSzYjVcSifrZ97EBs7ZMtDHhWEPbAF1WiPj97HzNhLgfY3wVDoE2kyqR7PSRle2VE4UEaQjnCjKywsT2uKTBL5eI9DRuIrladfme1Fm2qZC1hVnN/XIbFkc5VQbls5af3Q1jjQHFh+od1RhrRCUiOWSHUYXfI7v8apzOB1M5b96LJTF0Mo9VLekMAvIyEooZcCGXt8UP0pAufFtmSoJ3CmCbuWC7/XK2kimNEHmlPwh4eMlF/s+7Wka84+cc5IUizEh64WAA==",
+    "notes":  "本次更新两个插件的安装包。Painter 车线工具 0.11.2 修复小模型预览线偏移和连续使用遮罩生成后退出时的崩溃。保存工程并退出 Painter 后，打开「车线工具」点「更新安装」。新版请先选中绘画图层的内容缩略图。Blender 的 Visual Auto Normals 1.0.12 支持按集合或父级分层检查反面。打开插件页点「更新并启用」，建议先用「只分析」查看翻面建议。"
 }
